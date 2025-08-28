@@ -1,0 +1,6 @@
+/* App-level styles if needed */
+.container {}
+
+.user-card button {
+  min-width: 40px;
+}
